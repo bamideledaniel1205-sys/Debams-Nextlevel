@@ -1,0 +1,131 @@
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+div {
+    padding: 30px;
+    background-color: red;
+    width: 500px;
+    margin: 30px;
+    height: 2000px;
+    border-radius: 70px;
+    margin-left: 25em;
+    background-image: url(./image.html/gameback.jpg);
+    background-position:center;
+    background-repeat: no-repeat;
+}
+
+header {
+    text-align: center;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    font-style: italic;
+}
+
+nav {
+    position: sticky;
+    top: 0em;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 50px;
+    background-color: black;
+    width: auto;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+#home {
+    color: white;
+    text-align: center;
+}
+
+#games {
+text-align: center;
+color: white;
+}
+
+h2 {
+    color: white;
+    background-color: red;
+    display: inline-block;
+    padding: 5px;
+    margin: 5px;
+    border-radius: 15px;
+}
+
+.freefire {
+    width: 470px;
+    height: 200px;
+    border-radius: 60px;
+    
+}
+
+.gta {
+     width: 470px;
+    height: 200px;
+    border-radius: 60px;
+    
+}
+
+.shadow {
+     width: 470px;
+    height: 200px;
+    border-radius: 60px;
+    
+}
+
+#about {
+    color: white;
+    text-align: center;
+}
+
+.bros {
+    background-color:red;
+    display: inline-block;
+    padding: 5px;
+    margin: 5px;
+    border-radius: 15px;
+}
+
+.para {
+    text-align: left;
+}
+
+#contact {
+    text-align: center;
+    color: white;
+}
+
+.angry {
+     background-color:red;
+    display: inline-block;
+    padding: 5px;
+    margin: 5px;
+    border-radius: 15px;
+}
+
+.uncle {
+    text-align: left;
+}
+
+.mercy {
+    text-align: left;
+}
+
+footer {
+    color: red;
+}
